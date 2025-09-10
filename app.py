@@ -40,6 +40,7 @@ lap_in_stint = st.number_input("Lap number within stint", min_value=1, max_value
 track_temp = st.slider("Track Temperature (°C)", 0, 60, 30)
 air_temp = st.slider("Air Temperature (°C)", -10, 50, 20)
 compound = st.selectbox("Tire compound", ["SOFT","MEDIUM","HARD","UNKNOWN"])
+
 # Tire color legend
 st.markdown(
     """
